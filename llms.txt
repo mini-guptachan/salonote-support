@@ -2,7 +2,7 @@
 
 > salonote（サロノート）は、個人・小規模のネイルサロン・美容室向けのiPhone・iPadアプリです。施術中に追加したメニューやパーツの料金をリアルタイムで合計し、お客様に明細を見せながら会計できます。顧客カルテ、予約カレンダー、会計履歴、料金表をひとつに管理できます。無料版は顧客5名まで、プロ版は買い切り15,000円（月額料金なし）です。
 
-最終更新: 2026-11-24
+最終更新: 2026-12-11
 
 ## 基本情報
 
@@ -66,5 +66,10 @@
 - [ネイルサロンのカルテに書く項目](https://salonote.ohm.software/guide/nail-karte/)
 - [美容室のカルテに書く内容（カラーレシピと注意事項）](https://salonote.ohm.software/guide/hair-salon-karte/)
 - [個人サロンの顧客管理（紙・エクセル・アプリ）](https://salonote.ohm.software/guide/salon-customer-management/)
+- [サロンの無断キャンセル対策とキャンセルポリシーの例文](https://salonote.ohm.software/guide/salon-no-show-cancel/)
+- [個人サロンの予約管理｜紙・LINE・予約サイト・アプリの比較](https://salonote.ohm.software/guide/salon-reservation-methods/)
+- [ネイルサロン・美容室の開業に必要な届出](https://salonote.ohm.software/guide/salon-kaigyo-todokede/)
+- [サロンの領収書の書き方とインボイスの基本](https://salonote.ohm.software/guide/salon-receipt-invoice/)
+- [サロンの値上げのお知らせ例文と伝え方](https://salonote.ohm.software/guide/salon-price-increase-notice/)
 - [サポート・よくある質問](https://salonote.ohm.software/support/)
 - [プライバシーポリシー](https://salonote.ohm.software/privacy/)
