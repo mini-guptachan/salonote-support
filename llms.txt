@@ -52,6 +52,14 @@
 - 顧客データは端末内と、利用者本人のApple AccountのiCloudプライベートデータベースにのみ保存。開発者のサーバーには送信しない
 - アプリに広告SDK・解析SDKは含まれない。App Storeのプライバシー表示は「データの収集なし」
 
+## 無料テンプレート（ダウンロード）
+
+- ネイルサロン用顧客カルテ（PDF・A4）: https://salonote.ohm.software/assets/templates/salonote-karte-nail.pdf
+- 美容室用顧客カルテ（PDF・A4）: https://salonote.ohm.software/assets/templates/salonote-karte-hair.pdf
+- 顧客カルテの表（Excel .xlsx、お客様一覧・来店施術記録・カラーレシピ）: https://salonote.ohm.software/assets/templates/salonote-karte.xlsx
+- カウンセリングシート（ネイル、PDF・A4）: https://salonote.ohm.software/assets/templates/salonote-counseling-nail.pdf
+- カウンセリングシート（美容室、PDF・A4）: https://salonote.ohm.software/assets/templates/salonote-counseling-hair.pdf
+
 ## ページ
 
 - [トップページ（機能・料金・よくある質問）](https://salonote.ohm.software/)
@@ -59,13 +67,15 @@
 - [ネイルサロンの予約管理](https://salonote.ohm.software/nail-salon-reservation/)
 - [美容院・美容室の予約管理](https://salonote.ohm.software/hair-salon-reservation/)
 - [お役立ち記事の一覧](https://salonote.ohm.software/guide/)
+- [顧客カルテのテンプレート（無料・印刷用PDFとExcel）](https://salonote.ohm.software/guide/karte-template/)
+- [カウンセリングシートの項目と質問例（無料テンプレート）](https://salonote.ohm.software/guide/counseling-sheet/)
 - [ネイルの追加料金トラブルを防ぐ5つの方法](https://salonote.ohm.software/guide/nail-extra-fee-trouble/)
 - [ネイルサロンの料金計算の基本（税込・税抜、端数処理、割引）](https://salonote.ohm.software/guide/nail-price-calculation/)
-- [顧客管理アプリは月額と買い切りどちらがお得？](https://salonote.ohm.software/guide/nail-salon-app-cost/)
+- [顧客管理アプリは月額と買い切りどちらがお得？（1年・3年・5年の総額比較）](https://salonote.ohm.software/guide/nail-salon-app-cost/)
 - [ネイルサロンの料金表の作り方](https://salonote.ohm.software/guide/nail-price-list/)
-- [ネイルサロンのカルテに書く項目](https://salonote.ohm.software/guide/nail-karte/)
-- [美容室のカルテに書く内容（カラーレシピと注意事項）](https://salonote.ohm.software/guide/hair-salon-karte/)
-- [個人サロンの顧客管理（紙・エクセル・アプリ）](https://salonote.ohm.software/guide/salon-customer-management/)
+- [ネイルサロンのカルテ項目一覧（書き方の例）](https://salonote.ohm.software/guide/nail-karte/)
+- [美容室のカルテの書き方（項目一覧とカラーレシピの記入例）](https://salonote.ohm.software/guide/hair-salon-karte/)
+- [サロンの顧客管理は紙・エクセル・アプリのどれ？（無料で始める方法と移行手順）](https://salonote.ohm.software/guide/salon-customer-management/)
 - [サロンの無断キャンセル対策とキャンセルポリシーの例文](https://salonote.ohm.software/guide/salon-no-show-cancel/)
 - [個人サロンの予約管理｜紙・LINE・予約サイト・アプリの比較](https://salonote.ohm.software/guide/salon-reservation-methods/)
 - [ネイルサロン・美容室の開業に必要な届出](https://salonote.ohm.software/guide/salon-kaigyo-todokede/)
